@@ -1,1 +1,1 @@
-# -vscode-andronix-HACKATHONevent
+vscode-andronix-hackathon-event
